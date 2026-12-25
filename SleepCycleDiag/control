@@ -1,0 +1,9 @@
+Package: com.xxhhlk.sleepcyclediag
+Name: SleepCycleDiag
+Version: 0.1.1
+Architecture: iphoneos-arm
+Description: Phase-1 read-only diagnostic logger for Sleep Cycle alarm/volume behavior (iOS 13)
+Maintainer: xxhhlk
+Author: xxhhlk
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 13.0)

@@ -1,0 +1,9 @@
+Package: com.xxhhlk.sleepcyclevolfix
+Name: SleepCycleVolFix
+Version: 0.1.1
+Architecture: iphoneos-arm
+Description: Restore media volume after Sleep Cycle alarm is stopped (speaker -> 0, other output -> recorded volume)
+Maintainer: xxhhlk
+Author: xxhhlk
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 13.0)

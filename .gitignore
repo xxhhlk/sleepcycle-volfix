@@ -1,0 +1,10 @@
+# build artifacts
+out/
+.theos/
+packages/
+*.deb
+*.dSYM/
+*.log
+
+# macOS
+.DS_Store
