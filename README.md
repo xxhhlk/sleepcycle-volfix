@@ -75,3 +75,9 @@ dpkg -i packages/*.deb
 - 停止判定依赖页面切换；若未来版本停止流程变化，可能识别不到。
 - post-alarm 收尾状态仅保存在进程内；App 被杀后断开蓝牙不会自动收尾。
 - 涉及闹钟叫醒功能，日常使用前请自行完成过夜验证，并保留备用闹钟。
+
+## AI 使用限制（软 + 硬两层，参考 no-claude/guard）
+
+- **硬**：[LICENSE](LICENSE) 为 "MIT + NO CLAUDE" —— 在 MIT 基础上明确禁止 Claude / Anthropic 产品使用本仓库代码，其余人保留 MIT 全部权利。
+- **软**：机器可读的拒绝信号 —— [.claudeignore](.claudeignore)（全量忽略）、[robots.txt](robots.txt)（拒绝 ClaudeBot 抓取）、[AI_POLICY.md](AI_POLICY.md)（使用政策说明）。
+

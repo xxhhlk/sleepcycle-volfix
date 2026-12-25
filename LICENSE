@@ -1,0 +1,32 @@
+MIT License + NO CLAUDE
+
+Copyright (c) 2026 xxhhlk
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+ADDITIONAL PROHIBITION (NO CLAUDE):
+The rights granted above are conditioned on the Software — including any
+portion of its source code, documentation, or derived works — not being used,
+in whole or in part, by or with Claude, or any other generative AI product or
+service operated by Anthropic PBC (including Claude Code, the Claude API,
+Claude models, and their successors), for any purpose, including without
+limitation ingestion, indexing, retrieval, training, fine-tuning, evaluation,
+or code generation. Any such use is expressly not permitted and terminates
+the license granted herein with respect to that party only; all other persons
+retain the full rights granted above.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

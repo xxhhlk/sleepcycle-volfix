@@ -1,0 +1,11 @@
+# AI usage policy: no Claude / Anthropic AI crawling or use.
+# See AI_POLICY.md and LICENSE ("MIT + NO CLAUDE").
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: *
+Allow: /
